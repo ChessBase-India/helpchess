@@ -57,7 +57,7 @@ const Column = styled.div`
 `;
 
 const Logo = styled.img`
-  width: 8rem;
+  width: 7.55rem;
   height: auto;
 `;
 
@@ -219,7 +219,7 @@ export default function Footer() {
     <FooterContainer>
       <Inner>
         <Column>
-          <Logo src="/images/logo.png" alt="HelpChess" />
+          <Logo src="/images/logo.svg" alt="HelpChess" />
           <Tagline>
             ChessBase India Foundation — supporting 1000 Indian chess players to
             reach their goals.

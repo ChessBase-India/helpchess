@@ -30,7 +30,7 @@ const NavContainer = styled.nav`
 
 const Logo = styled.img`
   display: block;
-  width: 7.25rem;
+  width: 6.85rem;
   height: auto;
 `;
 
@@ -181,7 +181,7 @@ export default function Navbar() {
       </Hamburger>
 
       <Link href="/" aria-label="HelpChess home">
-        <Logo src="/images/logo.png" alt="HelpChess" width={126} height={40} />
+        <Logo src="/images/logo.svg" alt="HelpChess" width={126} height={38} />
       </Link>
 
       <Backdrop $open={menuOpen} onClick={() => setMenuOpen(false)} />
@@ -197,10 +197,10 @@ export default function Navbar() {
           </CrossButton>
 
           <Logo
-            src="/images/logo.png"
+            src="/images/logo.svg"
             alt="HelpChess"
             width={126}
-            height={40}
+            height={38}
           />
         </MenuHeader>
 
